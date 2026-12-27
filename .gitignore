@@ -1,0 +1,18 @@
+# Локальные настройки, временные файлы и резервные копии
+*.ini
+*.log
+*.tmp
+*.partial-*
+.ReelStudio-install-*
+ReelStudio-backup-*.exe
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+# Промежуточные файлы сборки
+*.o
+*.obj
+*.pdb
+*.lib
+*.class
+build/
